@@ -95,4 +95,4 @@ coverage/
 *.tmp
 *.temp
 node_modules
-.vscode/
+config.bat
